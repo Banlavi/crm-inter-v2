@@ -1,0 +1,14 @@
+$enable-responsive-font-sizes: true;
+
+.background-gradient {
+  background: linear-gradient(to right, rgba(128, 128, 128, 0.8) 50%, rgba(128, 128, 128, 0));
+}
+
+.rounded-20 {
+  border-radius: 20px !important;
+}
+
+.h-title {
+  font-size: clamp(1rem, 1.5rem, 2rem);
+}
+@import "bootstrap/scss/bootstrap";
